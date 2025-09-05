@@ -1,0 +1,34 @@
+ENGLISH
+Mission: Stop die Glocke, the Nazi bell.
+
+You play Lieutenant Mariotti, commander of the tank.
+You have 10 minutes to reach "die Glocke" before it is activated.
+During the mission, you will encounter several obstacles.
+Most of them are stationary, except for an ambulance travelling in the opposite direction to your tank and a blue lorry loaded with explosives, which is travelling slower than you.
+There is also a stationary blue lorry, which does not contain anything.
+
+Warning: The tank can be damaged in the following cases:
+- Collision with any object along the route (except the ambulance)
+- If you shoot at the ambulance
+- If it is hit by the explosion of the blue lorry carrying explosive supplies for the Nazi bell.
+- If you are hit by bombs from the bomber following you.
+
+After 6 hits, the mission fails.
+
+
+ITALIANO
+Missione: Fermare die Glocke, la campana nazista.
+
+Tu impersoni il tenente Mariotti, al comando del carro armato.
+Hai 10 minuti per raggiungere "die Glocke" prima che venga attivata.
+Durante la missione incontrerai diversi ostacoli.
+La maggior parte non è in movimento, ad eccezione di un'ambulanza che viaggia in direzione opposta al tuo carro armato e un autocarro blu carico di materiale esplosivo, che procede più lentamente di te.
+C'è anche un autocarro blu fermo, che invece non contiene nulla.
+
+Attenzione: Il carro armato può subire danni nei seguenti casi:
+- Collisione con qualsiasi oggetto lungo il percorso (eccetto l'ambulanza)
+- Se spari all'ambulanza
+- Se viene travolto dall'esplosione del autocarro blu che trasporta rifornimenti explosivi per la campana nazista.
+- Se vieni colpito dalle bombe del bombardiere che ti segue.
+
+Dopo 6 danni subiti, la missione fallisce.
