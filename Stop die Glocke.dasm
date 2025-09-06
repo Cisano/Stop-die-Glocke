@@ -843,8 +843,6 @@ moveTrees
 endMoveTrees
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 checkJoy
-	;lda #12 ;normal
-	;sta IdSfx
     JOYSTICK_MACRO
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 ;if missile0 not run lock the missile to the tank
@@ -2901,4 +2899,5 @@ Number9
 
 	org $fffc
 	.word Start
+
 	.word Start
